@@ -115,7 +115,7 @@ https://colab.research.google.com/drive/13zP-pVjNvehbidmQzpwFwWaUHd9_U-mh?usp=sh
 <img width="362" height="320" alt="image" src="https://github.com/user-attachments/assets/6c29342d-2754-424a-9438-ba08478b2f54" />
 
 
-<img width="388" height="330" alt="image" src="https://github.com/user-attachments/assets/1c34cd03-d077-4d74-9973-be477cd9020c" />
+
 
 
 <img width="341" height="323" alt="image" src="https://github.com/user-attachments/assets/8952d44d-96cf-4813-acca-672e734f16a9" />
